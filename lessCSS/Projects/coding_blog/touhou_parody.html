@@ -1,0 +1,45 @@
+---
+title: Touhou Parody
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% include "global-head-code.html"%}
+    <link rel="stylesheet" href="/css/globalLessCSS.css"/>
+    <script>
+        if (localStorage.getItem('preferredCSSMode') === 'modernCSS') {
+            window.location.replace('/../../modernCSS/Projects/coding_blog/touhou_parody');
+        }
+        if (localStorage.getItem('preferredCSSMode') === 'noCSS') {
+            window.location.replace('/../../noCSS/Projects/coding_blog/touhou_parody');
+        }
+    </script>
+</head>
+<body>
+    <div class="top_content">
+        {% lessCSSBackButton "/../lessCSS/Projects/coding_projects", "Go back to Coding Projects" %}
+    </div>
+    <div class="default_content" style="padding-left: 20vw; padding-right: 20vw;">
+        <h1>{{title}}</h1>
+        {% multiple_centered_images 
+            ["/assets/images/TouhouParody1.png", "/assets/images/TouhouParody2.png"],
+            ["", ""],
+            ["A screenshot of the parody game. includes lots of generic bullets.","A screenshot of the parody game. Includes rainbow-coloured bullets and a giant rainbow laser"],
+            ["20vw","20vw"]
+        %}
+        <p>Click the link below to download a zip file that contains a fan tribute to Touhou that I created! Please note that I optimised it for Linux, so no guarantees it'll work on other OSes. Also, I cannot guarantee the code is good, but I can guarantee that the code is human-made.</br></br>
+            Some helpful notes:
+        </p>
+        <ul>
+            <li>Each time you lose, you gain more and more extra lives, if you so choose. The first time you lose, you'll get 1 extra life. The second time will give you 3 extra lives. The third time will give you 6 extra lives, etc.</li>
+            <li>Pressing shift lets you move slower and also see your hitbox!</li>
+            <li>I will personally be proud of you if you can manage to beat the game using less than 10 lives! And I will be super impressed if you can do it without getting hit at all!</li>
+        </ul>    
+        </br></br>
+        <a aria-label="Download Touhou parody ZIP file" style="color:rgb(33, 86, 165)" href="https://drive.google.com/file/d/16XBB21CdcXGAbSMDagVGh-bCofQ5U0eg/view?usp=sharing">Download Touhou Parody ZIP file</a></li>
+        </br></br>
+    </div>
+    {% include "lessCSS-site-footer.html" %}
+</body>
+</html>

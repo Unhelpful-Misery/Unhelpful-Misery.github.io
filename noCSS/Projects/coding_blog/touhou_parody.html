@@ -1,0 +1,30 @@
+---
+title: Touhou Parody
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% include "global-head-code.html"%}
+    <script>
+        if (localStorage.getItem('preferredCSSMode') === 'modernCSS') {
+            window.location.replace('/../../modernCSS/Projects/coding_blog/touhou_parody');
+        }
+        if (localStorage.getItem('preferredCSSMode') === 'lessCSS') {
+            window.location.replace('/../../lessCSS/Projects/coding_blog/touhou_parody');
+        }
+    </script>
+</head>
+<body>
+    <a href="/../noCSS/Projects/coding_projects"><p>Go back to Coding Projects</p></a>
+    <h1>{{title}}</h1>
+    <p>Click the button below to download a zip file that contains a fan tribute to Touhou that I created! Please note that I optimised it for Linux, so no guarantees it'll work on other OSes. Also, I cannot guarantee the code is good, but I can guarantee that the code is human-made.</br></br>
+        Some helpful notes:</br>
+        Each time you lose, you gain more and more extra lives, if you so choose. The first time you lose, you'll get 1 extra life. The second time will give you 3 extra lives. The third time will give you 6 extra lives, etc.</br></br>
+        Pressing shift lets you move slower and also see your hitbox!</br></br>
+        I will personally be proud of you if you can manage to beat the game using less than 10 lives! And I will be super impressed if you can do it without getting hit at all!</br></br></br>
+    </p>
+    <a href="https://drive.google.com/file/d/16XBB21CdcXGAbSMDagVGh-bCofQ5U0eg/view?usp=sharing"><p>Download Touhou Parody ZIP</p></a></br></br></br>
+    {% include "noCSS-site-footer.html" %}
+</body>
+</html>

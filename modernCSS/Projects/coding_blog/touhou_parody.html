@@ -1,0 +1,66 @@
+---
+title: Touhou Parody
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% include "global-head-code.html"%}
+    <link rel="stylesheet" href="/css/global.css"/>
+    <link rel="stylesheet" href="/css/searchbar.css">
+
+    <div style="outline:none">
+        <a href="/../../lessCSS/Projects/coding_blog/touhou_parody" onclick="goToAccessibilityWebsite()" id="accessibilityWebsiteButton" class="page__content-skip-link">Go to accessible version of website</a>
+    </div>
+    <div style="outline:none">
+        <a href="#main-content" class="page__content-skip-link">Skip to main content</a>
+    </div>
+    <script defer>
+        function goToAccessibilityWebsite() {
+        localStorage.setItem('preferredCSSMode', 'lessCSS');
+        window.location.replace('/../../lessCSS/Projects/coding_blog/touhou_parody');
+        }
+    </script>
+
+    {% include "site-header.html" %}
+    <script>
+        if (localStorage.getItem('preferredCSSMode') === 'lessCSS') {
+            window.location.replace('/../../lessCSS/Projects/coding_blog/touhou_parody');
+        }
+        if (localStorage.getItem('preferredCSSMode') === 'noCSS') {
+            window.location.replace('/../../noCSS/Projects/coding_blog/touhou_parody');
+        }
+    </script>
+
+    <meta property="og:url" content="https://unhelpful-misery.github.io/modernCSS/Projects/coding_blog/touhou_parody/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Depresso's Touhou fangame!!">
+    <meta property="og:description" content="Go here to download Depresso's Touhou fangame! It should work on MacOS, Windows, and Linux!">
+</head>
+<body>
+    <div class="top_content" id="main-content" tabindex="-1" style="padding-left: 20vw; padding-right: 20vw;">
+        <h1>{{title}}</h1>
+        {% multiple_centered_images 
+            ["/assets/images/TouhouParody1.png", "/assets/images/TouhouParody2.png"],
+            ["", ""],
+            ["A screenshot of the parody game. includes lots of generic bullets.","A screenshot of the parody game. Includes rainbow-coloured bullets and a giant rainbow laser"],
+            ["20vw","20vw"]
+        %}
+        <p>Click the button below to download a zip file that contains a fan tribute to Touhou that I created! Please note that I optimised it for Linux, so no guarantees it'll work on other OSes. Also, I cannot guarantee the code is good, but I can guarantee that the code is human-made.</br></br>
+            Some helpful notes:
+        </p>
+        <li>Each time you lose, you gain more and more extra lives, if you so choose. The first time you lose, you'll get 1 extra life. The second time will give you 3 extra lives. The third time will give you 6 extra lives, etc.</li>
+        </br>
+        <li>Pressing shift lets you move slower and also see your hitbox!</li>
+        </br>
+        <li>I will personally be proud of you if you can manage to beat the game using less than 10 lives! And I will be super impressed if you can do it without getting hit at all!</li>
+    </div>
+    <div class="centered_content">
+        <a href="https://drive.google.com/file/d/16XBB21CdcXGAbSMDagVGh-bCofQ5U0eg/view?usp=sharing" class="button button1">Download the zip file!</a>
+    </div>
+    <div style="padding-top: 6vw"></div>
+    {% include "go-home-button.html"%}
+    <div style="padding-top: 12vw"></div>
+    {% include "site-footer.html" %}
+</body>
+</html>
